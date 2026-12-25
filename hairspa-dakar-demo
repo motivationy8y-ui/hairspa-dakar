@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HairSpa Dakar — Soins Capillaires & Coiffure | Sacré-Cœur</title>
+  <style>
+    :root {
+      --bg: #faf6f2;
+      --surface: #ffffff;
+      --ink: #2b211e;
+      --muted: #6c5b55;
+      --accent: #d97a66;
+      --accent-dark: #b85c49;
+      --taupe: #8f7568;
+      --border: #eadfd7;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(250, 246, 242, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 12px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--accent-dark);
+      letter-spacing: 0.02em;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 11px 18px;
+      border-radius: 999px;
+      border: 0;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn:hover { background: var(--accent-dark); transform: translateY(-1px); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover { background: var(--surface); }
+
+    .hero {
+      padding: 52px 0 36px;
+      display: grid;
+      gap: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      width: fit-content;
+      background: #f5e5de;
+      color: var(--accent-dark);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 1.12;
+      font-weight: 800;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 62ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .proof-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .proof-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .proof-card strong { display: block; font-size: 1.1rem; }
+    .proof-card span { color: var(--muted); font-size: 0.9rem; }
+
+    section { padding: 36px 0; }
+
+    h2 {
+      font-size: 1.55rem;
+      margin-bottom: 6px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card h3 { font-size: 1.08rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--taupe);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .cta-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 40px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">HairSpa Dakar</div>
+      <a class="btn" href="https://wa.me/221778582196?text=Bonjour%20HairSpa%20Dakar%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener">
+        Réserver sur WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <span class="badge">Sacré-Cœur • SC-146 (en face OBV)</span>
+      <h1>Soins capillaires, coiffure & détente sur mesure à Dakar.</h1>
+      <p class="lead">
+        Un espace chaleureux dédié aux cheveux naturels et texturés : détressage en douceur, soins profonds, mise en beauté et rituels complets.
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="https://wa.me/221778582196?text=Bonjour%20HairSpa%20Dakar%2C%20je%20veux%20des%20infos%20sur%20vos%20soins." target="_blank" rel="noopener">
+          Discuter sur WhatsApp
+        </a>
+        <a class="btn btn-outline" href="#services">Voir les prestations</a>
+      </div>
+
+      <div class="proof-bar">
+        <div class="proof-card">
+          <strong>4,3 / 5 (117 avis)</strong>
+          <span>Confiance locale Google</span>
+        </div>
+        <div class="proof-card">
+          <strong>10h00 – 19h00</strong>
+          <span>Ouvert tous les jours</span>
+        </div>
+        <div class="proof-card">
+          <strong>SC-146, Dakar</strong>
+          <span>2 en face OBV</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="container">
+      <h2>Prestations phares</h2>
+      <p class="section-sub">Tarifs et disponibilités confirmés directement sur votre catalogue WhatsApp.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">Soin préparatoire</span>
+          <h3>Détressage sans douleur</h3>
+          <p>Un rituel pensé pour assouplir la fibre et transformer le détressage en étape apaisante.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Cheveux naturels</span>
+          <h3>Soin & coiffure</h3>
+          <p>Hydratation, nutrition et coiffage adapté aux textures naturelles pour un rendu durable.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Beauté des mains & pieds</span>
+          <h3>Manucure & pédicure</h3>
+          <p>Finition soignée et mise en beauté express pour compléter votre passage au salon.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Détails</span>
+          <h3>Épilation sourcils</h3>
+          <p>Restructuration précise et douce pour encadrer le regard naturellement.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Fidélité</span>
+          <h3>Abonnement Hair Spa</h3>
+          <p>Formule régulière pour entretenir vos soins et vos coiffures tout au long de l'année.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="cta-box">
+        <div>
+          <h2>Prête pour votre prochain rendez-vous ?</h2>
+          <p class="section-sub" style="margin-bottom:0;">Réponse rapide via WhatsApp Business • 77 858 21 96</p>
+        </div>
+        <a class="btn" href="https://wa.me/221778582196?text=Bonjour%20HairSpa%20Dakar%2C%20je%20souhaite%20r%C3%A9server%20un%20cr%C3%A9neau." target="_blank" rel="noopener">
+          Demander un créneau
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;width:100%;">
+      <span>HairSpa Dakar — SC-146, en face OBV, Dakar</span>
+      <span>Aperçu démo par Dakar Visibilité Studio</span>
+    </div>
+  </footer>
+</body>
+</html>
